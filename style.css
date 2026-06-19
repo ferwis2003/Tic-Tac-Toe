@@ -1,0 +1,362 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Itim";
+}
+
+/* BACKGROUND*/
+
+.background {
+  background-image: url("./assets/back.png");
+  height: auto;
+  padding-top: 1px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+@media (max-width: 500px) {
+  .background {
+    background-image: url("./assets/backiphone.png");
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .background {
+    background-image: url("./assets/Backtablet.png");
+  }
+}
+
+/* JUGADORES */
+
+.players {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  margin-top: 5em;
+  margin-bottom: 5em;
+  color: white;
+}
+
+.player {
+  text-align: center;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.player-o {
+  color: #00a8ff;
+  border: 6px solid #00a8ff;
+}
+
+.player-x {
+  color: #666;
+  border: 6px solid #888;
+}
+
+.symbol {
+  position: absolute;
+  bottom: -5px;
+  right: -5px;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+}
+
+.player-o .symbol {
+  color: #00a8ff;
+}
+
+.player-x .symbol {
+  color: #666;
+}
+
+.iconplayer1,
+.player1 {
+  color: #09c372;
+}
+
+.iconplayer2,
+.player2 {
+  color: #498afb;
+}
+
+.player1,
+.player2 {
+  font-size: 40px;
+}
+
+.display {
+  color: white;
+  font-size: 25px;
+  text-align: center;
+  margin: 1em 0;
+}
+
+/* TABLERO */
+
+.container {
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 300px;
+}
+
+.tile {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px #00000029;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+  cursor: pointer;
+}
+
+.playerX {
+  color: #09c372;
+}
+
+.playerO {
+  color: #498afb;
+}
+
+/* CARD */
+
+.card {
+  background-color: rgba(59, 59, 59, 0.5);
+  border-radius: 29px;
+  padding: 1em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 400px;
+  margin: 0 auto;
+}
+
+/* CONTROLES */
+
+.controls {
+  position: fixed;
+  top: 5px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.controls button {
+  color: white;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  opacity: 0.8;
+}
+
+#back {
+  background-color: #c28e00;
+  width: 142px;
+  height: 119px;
+}
+
+#back img {
+  width: 67px;
+  height: 67px;
+}
+
+#reset {
+  background-color: #38f8ff;
+
+  width: 142px;
+  height: 119px;
+}
+
+#reset img {
+  width: 67px;
+  height: 67px;
+}
+
+/* PLAYER SECTION */
+
+.player-section {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-bottom: 1em;
+  color: white;
+}
+
+.player-section h2 {
+  font-size: 20px;
+}
+
+.player-section h2 img {
+  width: 50px;
+}
+
+/* GAME BOARD */
+
+#game-board {
+  align-self: flex-start;
+  position: relative;
+  top: -50px;
+  width: 400px;
+  margin: 0 auto;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 1023px) {
+
+  .players {
+    gap: 35px;
+  }
+
+  .avatar {
+    width: 90px;
+    height: 90px;
+
+    font-size: 28px;
+  }
+
+  .tile {
+    width: 90px;
+    height: 90px;
+
+    font-size: 40px;
+  }
+
+  .controls {
+    top: auto;
+    bottom: 20px;
+  }
+
+  #back,
+  #reset {
+    width: 100px;
+    height: 80px;
+  }
+
+}
+
+/* RESPONSIVE MOVIL */
+
+@media (max-width: 767px) {
+
+  .players {
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 2em;
+    margin-bottom: 2em;
+
+  }
+
+  .avatar {
+    width: 70px;
+    height: 70px;
+    font-size: 22px;
+  }
+
+  .symbol {
+    width: 25px;
+    height: 25px;
+    font-size: 14px;
+  }
+
+  .player1,
+  .player2 {
+    font-size: 22px;
+  }
+
+  .display {
+    font-size: 18px;
+  }
+
+  .container {
+    max-width: 240px;
+  }
+
+  .tile {
+    width: 75px;
+    height: 75px;
+    font-size: 32px;
+
+  }
+
+  .controls {
+    top: auto;
+    bottom: 20px;
+    justify-content: space-evenly;
+  }
+
+  #back,
+  #reset {
+    width: 75px;
+    height: 65px;
+  }
+
+  #back img,
+  #reset img {
+    width: 35px;
+    height: 35px;
+  }
+
+}
+
+/* LOADER */
+
+#loading {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: #3a3939a9;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  z-index: 9999;
+}
+
+.loader {
+  width: 60px;
+  height: 60px;
+  border: 6px solid #444;
+  border-top: 6px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

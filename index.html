@@ -1,0 +1,84 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+
+    <title>Tic-Tac-Toe</title>
+</head>
+<body>
+    <main class="background">
+        <div id="loading">
+            <div class="loader"></div>
+                <p>Cargando...</p>
+        </div>
+
+        <div id="game-board">
+
+            <div class="players">
+
+            <div class="player">
+                <div class="avatar player-x">
+                JE
+                <span class="symbol">✕</span>
+                </div>
+                <p>Jugador</p>
+            </div>
+
+            <h1>VS</h1>
+
+            <div class="player">
+                <div class="avatar player-o">
+                CPU
+                <span class="symbol">O</span>
+                </div>
+                <p>Computadora</p>
+            </div>
+
+            </div>
+
+            <div class="card">
+                <section class="player-section">
+                        <h2 id = "score1" class="iconplayer1">
+                            <img src="./assets/icon-icons.png" alt="Player 1">
+                            Jugador (0)
+                        </h2>
+                        <h2 id = "score2" class="iconplayer2">
+                            <img src="./assets/icon-icons.png" alt="Player 2">
+                            CPU (0)
+                        </h2>
+                        <h2 id = "score3" class="icondraw">
+                            <img class="draw" src="./assets/balanza.png" alt="Empate">
+                            Empate (0)
+                        </h2>
+                    </section>
+
+                    <section class="display">
+                        Player <span class="display-player playerX">X</span>'s turn
+                    </section>
+                    <section class="container">
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                    </section>
+                    <section class="display announcer hide"></section>
+                    <section class="controls">
+            </div>
+
+        </div>
+            <section class="controls">
+                <button id="back"><img id="back-img" src="./assets/atras.png" alt="Volver"/></button>
+                <button id="reset"><img id="reset-img" src="./assets/reset.png" alt="Reiniciar"/></button>
+            </section>
+    </main>
+</body>
+    <script src="app.js"></script>
+</html>
